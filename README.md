@@ -2,6 +2,10 @@
 
 An interactive retail sales and profitability analysis dashboard developed using Microsoft Power BI.
 
+## Dashboard Preview
+
+![Superstore Dashboard](Superstore%20sales%20%26%20profitability%20analysis.png)
+
 ## Project Overview
 
 This project analyses retail transaction data to understand sales performance, profitability, customer behaviour and regional trends.
@@ -60,7 +64,7 @@ Performed additional SQL analysis on the Superstore dataset using PostgreSQL to 
 - NULLIF and ROUND
 - Date and numeric functions
 
-**SQL Script:** `superstore_analysis.sql`
+[View SQL Analysis](sql_analysis/superstore_analysis.sql)
 
 ## Tools & Technologies
 
