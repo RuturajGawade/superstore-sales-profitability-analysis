@@ -66,12 +66,20 @@ Performed additional SQL analysis on the Superstore dataset using PostgreSQL to 
 
 [View SQL Analysis](superstore_analysis.sql)
 
+## Business Insights
+
+Detailed findings and business recommendations from all
+10 SQL analyses are available here:
+
+[View Business Insights](analysis/key_findings.md)
+
 ## Tools & Technologies
 
 - Microsoft Power BI
 - Power Query
 - DAX
 - Microsoft Excel
+- PostgreSQL
 
 ## Project Files
 
