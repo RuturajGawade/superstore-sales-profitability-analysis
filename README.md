@@ -64,7 +64,7 @@ Performed additional SQL analysis on the Superstore dataset using PostgreSQL to 
 - NULLIF and ROUND
 - Date and numeric functions
 
-[View SQL Analysis](sql_analysis/superstore_analysis.sql)
+[View SQL Analysis](superstore_analysis.sql)
 
 ## Tools & Technologies
 
